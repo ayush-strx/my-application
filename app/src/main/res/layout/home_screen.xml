@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- 1. Top Header -->
+    <ImageView
+        android:id="@+id/ig_watermark"
+        android:layout_width="140dp"
+        android:layout_height="36dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="18dp"
+        android:src="@drawable/insta_watermark" />
+
+    <ImageView
+        android:id="@+id/ig_message"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignTop="@+id/ig_watermark"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="16dp"
+        android:src="@drawable/insta_message" />
+
+    <ImageView
+        android:id="@+id/ig_like"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_toStartOf="@+id/ig_message"
+        android:layout_alignTop="@+id/ig_message"
+        android:layout_marginEnd="18dp"
+        android:src="@drawable/insta_like" />
+
+    <!-- 2. Stories Section -->
+    <ImageView
+        android:id="@+id/ig_person1"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_below="@+id/ig_watermark"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/monster" />
+
+    <TextView
+        android:id="@+id/txt_person1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ig_person1"
+        android:layout_alignStart="@+id/ig_person1"
+        android:layout_alignEnd="@+id/ig_person1"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="Your story"
+        android:textColor="#000000"
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/ig_person2"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_alignTop="@+id/ig_person1"
+        android:layout_toEndOf="@+id/ig_person1"
+        android:layout_marginStart="12dp"
+        android:src="@drawable/eren" />
+
+    <TextView
+        android:id="@+id/txt_person2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ig_person2"
+        android:layout_alignStart="@+id/ig_person2"
+        android:layout_alignEnd="@+id/ig_person2"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="eren_yeager"
+        android:textColor="#000000"
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/ig_person3"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_alignTop="@+id/ig_person1"
+        android:layout_toEndOf="@+id/ig_person2"
+        android:layout_marginStart="12dp"
+        android:src="@drawable/light" />
+
+    <TextView
+        android:id="@+id/txt_person3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ig_person3"
+        android:layout_alignStart="@+id/ig_person3"
+        android:layout_alignEnd="@+id/ig_person3"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="light_yagami"
+        android:textColor="#000000"
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/ig_person4"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_alignTop="@+id/ig_person1"
+        android:layout_toEndOf="@+id/ig_person3"
+        android:layout_marginStart="12dp"
+        android:src="@drawable/lawlight" />
+
+    <TextView
+        android:id="@+id/txt_person4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ig_person4"
+        android:layout_alignStart="@+id/ig_person4"
+        android:layout_alignEnd="@+id/ig_person4"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="l_lawliet"
+        android:textColor="#000000"
+        android:textSize="12sp" />
+
+    <!-- 3. Post Header (Profile Pic + Username + 3 Dots) -->
+    <ImageView
+        android:id="@+id/post_profile_pic"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_below="@+id/txt_person1"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/kakashi" />
+
+    <TextView
+        android:id="@+id/post_username"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@+id/post_profile_pic"
+        android:layout_alignTop="@+id/post_profile_pic"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="8dp"
+        android:text="berserk"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:textSize="14sp" />
+
+    <ImageView
+        android:id="@+id/post_menu"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignTop="@+id/post_profile_pic"
+        android:layout_marginEnd="14dp"
+        android:layout_marginTop="6dp"
+        android:src="@drawable/ic_dots" />
+
+    <!-- 4. Main Post Image -->
+    <ImageView
+        android:id="@+id/post_image"
+        android:layout_width="match_parent"
+        android:layout_height="360dp"
+        android:layout_below="@+id/post_profile_pic"
+        android:layout_marginTop="10dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/berserk_post" />
+
+    <!-- 5. Post Action Icons (Like, Comment, Share, Save) -->
+    <ImageView
+        android:id="@+id/post_like"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_below="@+id/post_image"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="12dp"
+        android:src="@drawable/insta_like" />
+
+    <ImageView
+        android:id="@+id/post_comment"
+        android:layout_width="62dp"
+        android:layout_height="28dp"
+        android:layout_toEndOf="@+id/post_like"
+        android:layout_alignTop="@+id/post_like"
+        android:layout_marginStart="16dp"
+        android:src="@drawable/ic_comment" />
+
+    <ImageView
+        android:id="@+id/post_share"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_toEndOf="@+id/post_comment"
+        android:layout_alignTop="@+id/post_like"
+        android:layout_marginStart="16dp"
+        android:src="@drawable/ic_share" />
+
+    <ImageView
+        android:id="@+id/post_save"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignTop="@+id/post_like"
+        android:layout_marginEnd="14dp"
+        android:src="@drawable/ic_save" />
+
+    <!-- 6. Bottom Navigation Bar -->
+    <ImageView
+        android:id="@+id/nav_home"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="28dp"
+        android:layout_marginBottom="16dp"
+        android:src="@drawable/ic_home" />
+
+    <ImageView
+        android:id="@+id/nav_search"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignTop="@+id/nav_home"
+        android:layout_toEndOf="@+id/nav_home"
+        android:layout_marginStart="48dp"
+        android:src="@drawable/ic_search" />
+
+    <ImageView
+        android:id="@+id/nav_add"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignTop="@+id/nav_home"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/ic_add" />
+
+    <ImageView
+        android:id="@+id/nav_reels"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignTop="@+id/nav_home"
+        android:layout_toStartOf="@+id/nav_profile"
+        android:layout_marginEnd="48dp"
+        android:src="@drawable/ic_reels" />
+
+    <ImageView
+        android:id="@+id/nav_profile"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="28dp"
+        android:layout_marginBottom="16dp"
+        android:src="@drawable/monster" />
+
+</RelativeLayout>
