@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="#FFFFFF">
+    android:layout_height="match_parent">
 
     <!-- Top Header -->
     <ImageView
@@ -53,7 +52,6 @@
         android:layout_marginTop="4dp"
         android:gravity="center"
         android:text="Your story"
-        android:textColor="#000000"
         android:textSize="12sp" />
 
     <ImageView
@@ -75,7 +73,6 @@
         android:layout_marginTop="4dp"
         android:gravity="center"
         android:text="eren_yeager"
-        android:textColor="#000000"
         android:textSize="12sp" />
 
     <ImageView
@@ -97,7 +94,6 @@
         android:layout_marginTop="4dp"
         android:gravity="center"
         android:text="light_yagami"
-        android:textColor="#000000"
         android:textSize="12sp" />
 
     <ImageView
@@ -107,7 +103,7 @@
         android:layout_alignTop="@+id/ig_person1"
         android:layout_toEndOf="@+id/ig_person3"
         android:layout_marginStart="12dp"
-        android:src="@drawable/lawlight" />
+        android:src="@drawable/lawliet" />
 
     <TextView
         android:id="@+id/txt_person4"
@@ -119,7 +115,6 @@
         android:layout_marginTop="4dp"
         android:gravity="center"
         android:text="l_lawliet"
-        android:textColor="#000000"
         android:textSize="12sp" />
 
     <!-- Post section  -->
@@ -142,7 +137,6 @@
         android:layout_marginTop="8dp"
         android:text="kakashi"
         android:textStyle="bold"
-        android:textColor="#000000"
         android:textSize="14sp" />
 
     <ImageView
@@ -201,6 +195,42 @@
         android:layout_alignTop="@+id/post_like"
         android:layout_marginEnd="14dp"
         android:src="@drawable/ic_save" />
+
+    <TextView
+        android:id="@+id/post_likes_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/post_like"
+        android:layout_alignStart="@+id/post_like"
+        android:layout_marginTop="8dp"
+        android:text="2,500 likes"
+        android:textStyle="bold"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/post_caption_username"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/post_likes_count"
+        android:layout_alignStart="@+id/post_likes_count"
+        android:layout_marginTop="4dp"
+        android:text="kakashi"
+        android:textStyle="bold"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/post_caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/post_caption_username"
+        android:layout_toEndOf="@+id/post_caption_username"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="6dp"
+        android:layout_marginEnd="14dp"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:text="Late for training again. Copying a thousand jutsus takes time."
+        android:textSize="14sp" />
 
     <!-- Bottom Navigation Bar -->
     <ImageView
